@@ -2,7 +2,14 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { FaCode, FaDatabase, FaFlask, FaNetworkWired, FaRobot, FaShieldHalved } from "react-icons/fa6";
+import {
+  FaCode,
+  FaDatabase,
+  FaFlask,
+  FaNetworkWired,
+  FaRobot,
+  FaShieldHalved,
+} from "react-icons/fa6";
 import {
   SiAngular,
   SiClaude,

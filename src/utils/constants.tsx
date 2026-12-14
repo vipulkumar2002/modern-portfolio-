@@ -1,9 +1,4 @@
-import {
-  SiFacebook,
-  SiGithub,
-  SiLinkedin,
-  SiWhatsapp,
-} from "react-icons/si";
+import { SiFacebook, SiGithub, SiLinkedin, SiWhatsapp } from "react-icons/si";
 
 const FIRST_CARD_ANIMATION_OFFERINGS = {
   initial: {
@@ -91,7 +86,8 @@ const SOCIAL_LINKS = [
     icon: <SiLinkedin />,
   },
   {
-    href: process.env.NEXT_PUBLIC_GITHUB_URL ?? "https://github.com/vipulkumar2002",
+    href:
+      process.env.NEXT_PUBLIC_GITHUB_URL ?? "https://github.com/vipulkumar2002",
     label: "GitHub",
     icon: <SiGithub />,
   },
@@ -111,8 +107,7 @@ const SOCIAL_LINKS = [
 
 const CONTACT_EMAIL =
   process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "vipulkumarpatel2002@gmail.com";
-const CONTACT_PHONE =
-  process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+917415384611";
+const CONTACT_PHONE = process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+917415384611";
 
 export {
   FIRST_CARD_ANIMATION_OFFERINGS,

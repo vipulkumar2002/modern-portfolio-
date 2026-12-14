@@ -86,11 +86,17 @@ const Contact = () => {
           ))}
         </div>
         <div className="mt-5 flex flex-col items-center justify-center gap-2 text-sm text-white/80 sm:flex-row sm:gap-6">
-          <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-2 hover:text-primaryYellow">
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="flex items-center gap-2 hover:text-primaryYellow"
+          >
             <FiMail aria-hidden="true" />
             {CONTACT_EMAIL}
           </a>
-          <a href={`tel:${CONTACT_PHONE}`} className="flex items-center gap-2 hover:text-primaryYellow">
+          <a
+            href={`tel:${CONTACT_PHONE}`}
+            className="flex items-center gap-2 hover:text-primaryYellow"
+          >
             <FiPhone aria-hidden="true" />
             {CONTACT_PHONE}
           </a>

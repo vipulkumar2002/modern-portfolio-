@@ -43,7 +43,13 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
             LinkedIn
           </a>
           {", or "}
-          <a href={`tel:${CONTACT_PHONE}`} className="underline text-backgroundBlue">phone</a>.
+          <a
+            href={`tel:${CONTACT_PHONE}`}
+            className="underline text-backgroundBlue"
+          >
+            phone
+          </a>
+          .
         </p>
       </div>,
     );

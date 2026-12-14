@@ -121,7 +121,10 @@ export const StickyScroll = ({ content }: StickyScrollProps) => {
             </div>
 
             <Image
-              alt={item.title + " || Vipul Kumar Patel Projects || Software Engineer"}
+              alt={
+                item.title +
+                " || Vipul Kumar Patel Projects || Software Engineer"
+              }
               loading="lazy"
               width={1203}
               height={753}

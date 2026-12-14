@@ -12,7 +12,9 @@ const Footer = () => {
 
       <div className="container mx-auto mb-12 mt-6 grid max-w-6xl gap-8 py-12 md:grid-cols-[1.1fr_1.4fr_1.1fr] md:gap-16 text-center md:text-left">
         <div>
-          <h2 className="text-2xl font-semibold text-white">Vipul Kumar Patel</h2>
+          <h2 className="text-2xl font-semibold text-white">
+            Vipul Kumar Patel
+          </h2>
           <p className="mt-3 text-sm text-neutral-300">
             Help you launch experiences that look great, perform fast, and scale
             effortlessly — front to back.
