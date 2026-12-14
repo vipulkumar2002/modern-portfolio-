@@ -46,7 +46,6 @@ import {
   ReactQueryIcon,
   RedisIcon,
   ReduxIcon,
-  StrapiIcon,
   TailwindIcon,
   TypeScriptIcon,
   VercelIcon,
@@ -86,7 +85,6 @@ const Offerings = () => {
               <ExpressJSIcon />
               <MongoDBIcon />
               <PostgresIcon />
-              <StrapiIcon />
               <GraphQLIcon />
               <RedisIcon />
               <PostmanIcon />
@@ -113,7 +111,9 @@ const Offerings = () => {
       Icon: VscVscodeInsiders,
       name: "Clean & Maintainable Code",
       description: "Readable, scalable, and future-proof.",
-      href: "https://github.com/deepeshjaindj",
+      href:
+        process.env.NEXT_PUBLIC_LINKEDIN_URL ??
+        "https://www.linkedin.com/in/vipul-p-46171118a/",
       cta: "Github",
       className: "col-span-3 lg:col-span-1 order-2",
       linkType: "external",
@@ -193,7 +193,7 @@ const Offerings = () => {
                 src={"/globe-img.png"}
                 width={600}
                 height={600}
-                alt="Globe Image || Deepesh Jain Portfolio"
+                alt="Globe Image || Vipul Kumar Patel Portfolio"
               />
             </div>
             <div className="pointer-events-none absolute inset-0 h-full bg-[radial-gradient(circle_at_50%_200%,rgba(0,0,0,0.2),rgba(255,255,255,0))]" />

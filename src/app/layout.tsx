@@ -33,17 +33,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Deepesh Jain - An Engineer and a Problem Solver",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  ),
+  title: {
+    default: "Vipul Patel | Senior Software Engineer",
+    template: "%s | Vipul Patel",
+  },
   description:
-    "Experienced Fullstack Developer building scalable web apps using React, Next, Node, and Tailwind.",
-  authors: [{ name: "Deepesh Jain", url: "https://deepeshjain.vercel.app" }],
+    "Vipul Patel is a Senior Software Engineer specializing in React, Angular, TypeScript, Node.js, AWS, and Generative AI solutions.",
+  alternates: {
+    canonical: "/",
+  },
+  authors: [{ name: "Vipul Kumar Patel" }],
   keywords: [
-    "Deepesh Jain",
-    "Deepesh Jain Portfolio",
-    "Deepesh Jain Resume",
+    "Vipul Kumar Patel",
+    "Vipul Patel Portfolio",
+    "Vipul Patel",
+    "Vipul Software Engineer",
+    "Vipul Patel Senior Software Engineer",
     "Fullstack Developer",
     "Frontend Developer",
     "Backend Developer",
+    "Software Engineer",
     "React Developer",
     "Next.js Developer",
     "JavaScript Developer",
@@ -56,21 +68,39 @@ export const metadata: Metadata = {
     "Freelance Developer",
     "Mern Stack Developer",
     "Remote Developer",
+    "Angular Developer",
+    "Generative AI Engineer",
+    "LangChain Developer",
+    "Python Developer",
   ],
   abstract:
-    "I'm Deepesh Jain, a passionate React & Fullstack Developer with 3+ years of experience crafting dynamic, scalable, and modern web applications. I specialize in React, Node.js, TypeScript, and cloud services like AWS — blending performance and design into seamless user experiences. From portfolios to multi-tenant platforms, I turn ideas into products that perform and scale. Let’s build something great together.",
-  creator: "Deepesh Jain",
-  applicationName: "Deepesh Jain Portfolio",
+    "I'm Vipul Kumar Patel, a Senior Software Engineer building performant, scalable web applications and Generative AI solutions with React, Angular, TypeScript, Python, Node.js, AWS, LangChain, and OpenAI APIs.",
+  creator: "Vipul Kumar Patel",
+  applicationName: "Vipul Kumar Patel Portfolio",
   category: "Technology",
-  publisher: "Deepesh Jain",
+  publisher: "Vipul Kumar Patel",
   openGraph: {
-    title: "Deepesh Jain - An Engineer and a Problem Solver",
+    title: "Vipul Patel | Senior Software Engineer",
     description:
-      "Experienced Fullstack Developer building scalable web apps using React, Next, Node, and Tailwind.",
-    siteName: "Deepesh Jain Portfolio",
-    url: "https://deepeshjain.vercel.app",
+      "Portfolio of Vipul Patel, a Senior Software Engineer building scalable web applications, Angular and React products, and Generative AI solutions.",
+    siteName: "Vipul Kumar Patel Portfolio",
     type: "website",
     countryName: "India",
+    images: [
+      {
+        url: "/profile-pic-2.png",
+        width: 512,
+        height: 512,
+        alt: "Vipul Patel - Senior Software Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vipul Patel | Senior Software Engineer",
+    description:
+      "Portfolio of Vipul Patel: React, Angular, TypeScript, Node.js, AWS, and Generative AI engineer.",
+    images: ["/profile-pic-2.png"],
   },
 };
 
@@ -88,19 +118,35 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "Deepesh Jain",
-              url: "https://deepeshjain.vercel.app",
+              name: "Vipul Kumar Patel",
+              alternateName: ["Vipul Patel", "Vipul"],
+              url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+              image: "/profile-pic-2.png",
               sameAs: [
-                "https://github.com/deepeshjaindj",
-                "https://linkedin.com/in/deepeshjain-dj",
+                process.env.NEXT_PUBLIC_LINKEDIN_URL ??
+                  "https://www.linkedin.com/in/vipul-p-46171118a/",
+                process.env.NEXT_PUBLIC_GITHUB_URL ??
+                  "https://github.com/vipulkumar2002",
+                process.env.NEXT_PUBLIC_FACEBOOK_URL ??
+                  "https://www.facebook.com/vipul.patel.393187",
               ],
-              jobTitle: "Fullstack Developer",
+              jobTitle: "Senior Software Engineer",
               worksFor: {
                 "@type": "Organization",
                 name: "Ksolves India Limited",
               },
               description:
-                "Fullstack Developer specializing in scalable web apps using React, Next.js, Node.js, and TypeScript.",
+                "Senior Software Engineer specializing in React, Angular, TypeScript, Python, Node.js, AWS, and Generative AI solutions.",
+              knowsAbout: [
+                "React",
+                "Angular",
+                "TypeScript",
+                "Python",
+                "Node.js",
+                "Generative AI",
+                "LangChain",
+                "AWS",
+              ],
             }),
           }}
         />

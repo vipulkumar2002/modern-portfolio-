@@ -3,9 +3,10 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { BiCheckCircle, BiLoader } from "react-icons/bi";
-import { SOCIAL_LINKS } from "@/utils/constants";
+import { CONTACT_EMAIL, CONTACT_PHONE, SOCIAL_LINKS } from "@/utils/constants";
 import Image from "next/image";
 import { FaX } from "react-icons/fa6";
+import { FiMail, FiPhone } from "react-icons/fi";
 import toast from "react-hot-toast";
 
 interface ContactFormProps {
@@ -24,14 +25,17 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
         <p className="text-sm mt-1">
           Try again later or contact me via{" "}
           <a
-            href="mailto:deepeshjainofficial@gmail.com"
+            href={`mailto:${CONTACT_EMAIL}`}
             className="underline text-backgroundBlue"
           >
             email
           </a>
           {", "}
           <a
-            href="https://linkedin.com/in/deepeshjain-dj"
+            href={
+              process.env.NEXT_PUBLIC_LINKEDIN_URL ??
+              "https://www.linkedin.com/in/vipul-p-46171118a/"
+            }
             target="_blank"
             rel="noopener noreferrer"
             className="underline text-backgroundBlue"
@@ -39,15 +43,7 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
             LinkedIn
           </a>
           {", or "}
-          <a
-            href="https://wa.me/918120183005"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline text-backgroundBlue"
-          >
-            Whatsapp
-          </a>
-          .
+          <a href={`tel:${CONTACT_PHONE}`} className="underline text-backgroundBlue">phone</a>.
         </p>
       </div>,
     );
@@ -71,8 +67,8 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          email: form.email,
-          message: form.message,
+          email: form.email.trim(),
+          message: form.message.trim(),
         }),
       });
 
@@ -84,10 +80,14 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
         });
         handleClose();
       } else {
+        const data = await res.json().catch(() => null);
+        if (data?.error) {
+          toast.error(data.error);
+          return;
+        }
         errorToast();
       }
-    } catch (e) {
-      console.log(e);
+    } catch {
       errorToast();
     } finally {
       setIsSubmitting(false);
@@ -96,15 +96,15 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center"
+      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto p-3 sm:items-center sm:p-6"
       onClick={handleClose}
     >
       <div
-        className="relative px-6 py-12 bg-neutral-900/60 w-full max-w-xl border border-neutral-700 rounded-2xl backdrop-blur shadow-lg h-fit m-auto mx-6 md:mx-8"
+        className="relative my-auto max-h-[calc(100dvh-1.5rem)] w-full max-w-xl overflow-y-auto rounded-2xl border border-neutral-700 bg-neutral-900/60 px-4 py-8 shadow-lg backdrop-blur sm:max-h-[calc(100dvh-3rem)] sm:px-6 sm:py-10"
         onClick={(e) => e.stopPropagation()} // prevent outside click
       >
         <div
-          className="absolute top-10 right-10 cursor-pointer text-neutral-400 hover:text-white"
+          className="absolute right-4 top-4 cursor-pointer text-neutral-400 hover:text-white sm:right-6 sm:top-6"
           onClick={handleClose}
         >
           <FaX />
@@ -117,20 +117,20 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
           className="text-center mb-6"
         >
           <Image
-            src="/dj-logo.png"
-            alt="Deepesh Jain Logo || Fullstack Developer"
+            src="/profile-pic-2.png"
+            alt="Vipul Kumar Patel"
             width={64}
             height={64}
-            className="m-auto mb-6"
+            className="m-auto mb-6 h-16 w-16 rounded-2xl object-cover"
           />
           <h1 className="text-4xl font-bold text-white">Let’s Connect</h1>
-          <p className="mt-4 text-neutral-300 text-lg">
+          <p className="mt-3 text-base text-neutral-300 sm:mt-4 sm:text-lg">
             Got a project or idea? Drop me a message below.
           </p>
         </motion.div>
 
         <motion.div
-          className="flex justify-center gap-5 text-neutral-300 mb-6"
+          className="mb-5 flex justify-center gap-4 text-neutral-300 sm:mb-6 sm:gap-5"
           initial="hidden"
           animate="visible"
           variants={{
@@ -153,13 +153,30 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
           ))}
         </motion.div>
 
+        <div className="mb-6 flex flex-col items-center justify-center gap-2 text-sm text-neutral-300 sm:flex-row sm:gap-5">
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="flex items-center gap-2 transition-colors hover:text-primaryYellow"
+          >
+            <FiMail aria-hidden="true" />
+            <span>{CONTACT_EMAIL}</span>
+          </a>
+          <a
+            href={`tel:${CONTACT_PHONE}`}
+            className="flex items-center gap-2 transition-colors hover:text-primaryYellow"
+          >
+            <FiPhone aria-hidden="true" />
+            <span>{CONTACT_PHONE}</span>
+          </a>
+        </div>
+
         <div className="mx-auto h-px w-[50%] bg-gradient-to-r from-white/50 via-white/90 to-white/50 mb-6" />
 
-        <p className="text-neutral-400 text-center mb-4">Send a message</p>
+        <p className="mb-4 text-center text-neutral-400">Send a message</p>
 
         <motion.form
           onSubmit={handleSubmit}
-          className="space-y-6"
+          className="space-y-4 sm:space-y-6"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.5 }}
@@ -186,7 +203,7 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
             <textarea
               required
               name="message"
-              rows={5}
+              rows={4}
               value={form.message}
               onChange={handleChange}
               className="w-full rounded-xl border border-neutral-700 bg-neutral-800 p-3 text-white placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-primaryYellow transition-all"

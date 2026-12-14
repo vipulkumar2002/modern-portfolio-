@@ -1,7 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import { HiMail } from "react-icons/hi";
-import { SOCIAL_LINKS } from "@/utils/constants";
+import { CONTACT_EMAIL, CONTACT_PHONE, SOCIAL_LINKS } from "@/utils/constants";
+import { FiPhone } from "react-icons/fi";
 import { FaDownload } from "react-icons/fa6";
 
 const Footer = () => {
@@ -11,7 +12,7 @@ const Footer = () => {
 
       <div className="container mx-auto mb-12 mt-6 grid max-w-6xl gap-8 py-12 md:grid-cols-[1.1fr_1.4fr_1.1fr] md:gap-16 text-center md:text-left">
         <div>
-          <h2 className="text-2xl font-semibold text-white">Deepesh Jain</h2>
+          <h2 className="text-2xl font-semibold text-white">Vipul Kumar Patel</h2>
           <p className="mt-3 text-sm text-neutral-300">
             Help you launch experiences that look great, perform fast, and scale
             effortlessly — front to back.
@@ -49,7 +50,7 @@ const Footer = () => {
               ))}
               <li>
                 <a
-                  href="/Deepesh-Jain-Resume.pdf"
+                  href="/Vipul-Patel-Resume.pdf"
                   download
                   className="transition-colors hover:text-primaryYellow flex items-center gap-1"
                 >
@@ -79,10 +80,10 @@ const Footer = () => {
 
         {/* KEY WORDS HIDDEN */}
         <div className="hidden">
-          <h1>Deepesh Jain</h1>
-          <h1>Full stack developer</h1>
-          <h1>Front end developer</h1>
-          <h1>Freelance developer</h1>
+          <h1>Vipul Kumar Patel</h1>
+          <h1>Software Engineer</h1>
+          <h1>React Developer</h1>
+          <h1>Generative AI Developer</h1>
           <h1>end to end delivery</h1>
           <h1>React</h1>
           <h1>Next.js</h1>
@@ -102,19 +103,25 @@ const Footer = () => {
           <p className="mt-3 flex items-center gap-2 text-base text-primaryYellow justify-center md:justify-start">
             <HiMail />
             <a
-              href="mailto:deepeshjainofficial@gmail.com?subject=Let's%20catch%20up%20for%20a%20cool%20opportunity!"
+              href={`mailto:${CONTACT_EMAIL}?subject=Portfolio%20inquiry`}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline"
             >
-              deepeshjainofficial@gmail.com
+              {CONTACT_EMAIL}
+            </a>
+          </p>
+          <p className="mt-3 flex items-center justify-center gap-2 text-base text-primaryYellow md:justify-start">
+            <FiPhone />
+            <a href={`tel:${CONTACT_PHONE}`} className="hover:underline">
+              {CONTACT_PHONE}
             </a>
           </p>
         </div>
       </div>
       <div className="mx-auto h-px w-full max-w-7xl bg-gradient-to-r from-primaryYellow via-white/50 to-primaryYellow" />
       <p className="container py-10 text-center text-sm text-neutral-100">
-        Copyright © {new Date().getFullYear()} Deepesh Jain. All rights
+        Copyright © {new Date().getFullYear()} Vipul Kumar Patel. All rights
         reserved.
       </p>
     </footer>

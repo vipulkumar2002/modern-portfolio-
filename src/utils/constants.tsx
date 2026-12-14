@@ -1,8 +1,7 @@
 import {
-  SiLinkedin,
+  SiFacebook,
   SiGithub,
-  SiStackoverflow,
-  SiX,
+  SiLinkedin,
   SiWhatsapp,
 } from "react-icons/si";
 
@@ -85,35 +84,41 @@ const FILE_TREE_ELEMENTS = [
 
 const SOCIAL_LINKS = [
   {
-    href: "http://linkedin.com/in/deepeshjain-dj",
+    href:
+      process.env.NEXT_PUBLIC_LINKEDIN_URL ??
+      "https://www.linkedin.com/in/vipul-p-46171118a/",
     label: "LinkedIn",
     icon: <SiLinkedin />,
   },
   {
-    href: "https://github.com/deepeshjaindj",
+    href: process.env.NEXT_PUBLIC_GITHUB_URL ?? "https://github.com/vipulkumar2002",
     label: "GitHub",
     icon: <SiGithub />,
   },
   {
-    href: "https://stackoverflow.com/users/14953697/deepesh-jain",
-    label: "Stack Overflow",
-    icon: <SiStackoverflow />,
-  },
-  {
-    href: "https://twitter.com/deepeshjaindj2",
-    label: "Twitter",
-    icon: <SiX />,
-  },
-  {
-    href: "https://wa.me/918120183005",
+    href: process.env.NEXT_PUBLIC_WHATSAPP_URL ?? "https://wa.me/917415384611",
     label: "Whatsapp",
     icon: <SiWhatsapp />,
   },
+  {
+    href:
+      process.env.NEXT_PUBLIC_FACEBOOK_URL ??
+      "https://www.facebook.com/vipul.patel.393187",
+    label: "Facebook",
+    icon: <SiFacebook />,
+  },
 ];
+
+const CONTACT_EMAIL =
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "vipulkumarpatel2002@gmail.com";
+const CONTACT_PHONE =
+  process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+917415384611";
 
 export {
   FIRST_CARD_ANIMATION_OFFERINGS,
   SECOND_CARD_ANIMATION_OFFERINGS,
   FILE_TREE_ELEMENTS,
   SOCIAL_LINKS,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
 };

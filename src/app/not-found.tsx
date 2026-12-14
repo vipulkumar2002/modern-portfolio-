@@ -50,7 +50,7 @@ export default function NotFound() {
           You’ve drifted into the void.
         </p>
         <p className="mb-10 text-sm text-neutral-400">
-          But don’t worry, Deepesh has left a portal for you 👇
+          But don’t worry, Vipul has left a portal for you 👇
         </p>
 
         <div className="flex flex-wrap justify-center gap-4">

@@ -1,103 +1,44 @@
 "use client";
 
-import Image from "next/image";
-import React from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { AuroraText, BackgroundBeamsCollide, FloatingDock } from "../atoms";
 import { SOCIAL_LINKS } from "@/utils/constants";
 
-const About = () => {
-  return (
-    <section
-      id="about"
-      className="relative flex flex-col items-center justify-center min-h-dvh w-full bg-white text-neutral-800"
-    >
-      <BackgroundBeamsCollide>
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="w-full max-w-7xl flex flex-col items-center text-center pt-12 font-sans px-4 sm:px-6 lg:px-10 xl:px-16"
-        >
-          <h1 className="text-4xl sm:text-4xl md:text-5xl font-serif font-semibold leading-tight max-w-6xl">
-            More Than Just Code –{" "}
-            <AuroraText
-              className="font-display italic font-bold"
-              colors={["#ce2094", "#7324daf8", "#e2258d"]}
-              speed={2}
-            >
-              I Build Experiences
-            </AuroraText>
-          </h1>
-          <h2 className="text-lg sm:text-xl md:text-2xl mt-2 text-neutral-600">
-            Driven by curiosity, focused on craft, and fueled by coffee &
-            creativity
-          </h2>
-
-          <div className="mt-15 w-full flex flex-col md:flex-row gap-10 items-center text-neutral-600">
-            {/* Text Section */}
-            <motion.div
-              initial={{ opacity: 0, x: -40 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7 }}
-              viewport={{ once: true }}
-              className="flex-1 text-left text-base md:text-lg leading-relaxed space-y-4 order-2 md:order-1"
-            >
-              <h4 className="text-neutral-500 font-bold text-sm tracking-wide text-center md:text-left">
-                KNOW ABOUT ME
-              </h4>
-              <p className="text-center md:text-left">
-                Hey, I’m Deepesh Jain — a Fullstack Developer who’s obsessed
-                with crafting interfaces that don’t just look good, but feel
-                right.
-              </p>
-              <p className="text-center md:text-left">
-                I believe the best web experiences happen when design and
-                engineering shake hands — and that’s exactly where I thrive.
-                Whether I’m architecting a system or obsessing over a button’s
-                hover state, I bring equal parts logic and love to both sides of
-                the stack.
-              </p>
-              <p className="text-center md:text-left">
-                Performance, accessibility, responsive design, clean code —
-                these aren’t buzzwords to me, they’re checkboxes I never skip.
-              </p>
-              <p className="text-center md:text-left">
-                When I’m not coding, I’m probably diving into a new tech tool,
-                sipping coffee ☕, or mentoring fellow devs in the community.
-              </p>
-              <p className="text-center md:text-left">
-                Let’s build something that isn’t just functional — but
-                unforgettable. 🚀
-              </p>
-              <FloatingDock
-                mobileClassName="translate-y-20"
-                items={SOCIAL_LINKS}
-              />
-            </motion.div>
-
-            {/* Image Section */}
-            <motion.div
-              initial={{ opacity: 0, x: 40 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7 }}
-              viewport={{ once: true }}
-              className="flex-1 flex justify-end order-1 md:order-2 max-w-[300px] md:max-w-[100%]"
-            >
-              <Image
-                src="/deepesh-jain-crop.png"
-                alt="Deepesh Jain || Frontend Developer || React Developer"
-                width={450}
-                height={400}
-                className="rounded-2xl object-cover md:shadow-xl"
-              />
-            </motion.div>
-          </div>
-        </motion.div>
-      </BackgroundBeamsCollide>
-    </section>
-  );
-};
+const About = () => (
+  <section id="about" className="relative flex min-h-dvh w-full flex-col items-center justify-center bg-white text-neutral-800">
+    <BackgroundBeamsCollide>
+      <motion.div initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} viewport={{ once: true }} className="flex w-full max-w-7xl flex-col items-center px-4 pt-12 text-center font-sans sm:px-6 lg:px-10 xl:px-16">
+        <h1 className="max-w-6xl text-4xl font-semibold leading-tight sm:text-4xl md:text-5xl font-serif">More Than Just Code -{" "}<AuroraText className="font-display italic font-bold" colors={["#ce2094", "#7324daf8", "#e2258d"]} speed={2}>I Build Experiences</AuroraText></h1>
+        <h2 className="mt-2 text-lg text-neutral-600 sm:text-xl md:text-2xl">Driven by curiosity, focused on craft, and fueled by continuous learning</h2>
+        <div className="mt-15 flex w-full flex-col items-center gap-10 text-neutral-600 md:flex-row">
+          <motion.div initial={{ opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} viewport={{ once: true }} className="order-2 flex-1 space-y-4 text-left text-base leading-relaxed md:order-1 md:text-lg">
+            <h4 className="text-center text-sm font-bold tracking-wide text-neutral-500 md:text-left">KNOW ABOUT ME</h4>
+            <p className="text-center md:text-left">Hey, I&apos;m Vipul Kumar Patel - a Senior Software Engineer with 4+ years of experience building performant, scalable web applications.</p>
+            <p className="text-center md:text-left">I work across React.js and Angular with TypeScript, JavaScript, and Python, building responsive interfaces, reusable component architecture, and reliable backend services with Node.js and Express.</p>
+            <p className="text-center md:text-left">My experience includes Redux Toolkit, NgRx, React Query, RxJS, REST APIs, WebSockets, PostgreSQL, MongoDB, Redis, OAuth2, Cypress, unit testing, AWS, and CI/CD pipelines.</p>
+            <p className="text-center md:text-left">I build Generative AI solutions with LangChain, LangFlow, OpenAI APIs, prompt engineering, RAG pipelines, vector embeddings, tool-calling agents, and multi-agent orchestration.</p>
+            <p className="text-center md:text-left">I enjoy turning complex business requirements into scalable products, improving performance, mentoring engineers, and delivering thoughtful user experiences.</p>
+            <p className="text-center md:text-left">
+              When I’m not coding, I’m probably diving into a new tech tool,
+              sipping coffee ☕, or mentoring fellow devs in the community.
+            </p>
+            <p className="text-center md:text-left">Let&apos;s build something useful, maintainable, and ready to scale. 🚀</p>
+            <FloatingDock mobileClassName="translate-y-20" items={SOCIAL_LINKS} />
+          </motion.div>
+          <motion.div initial={{ opacity: 0, x: 40 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} viewport={{ once: true }} className="order-1 flex flex-1 justify-center md:order-2 md:justify-end">
+            <Image
+              src="/drowing-image.png"
+              alt="Vipul Kumar Patel || Frontend Developer || React Developer"
+              width={320}
+              height={320}
+              className="h-64 w-64 rounded-3xl object-cover shadow-xl md:h-80 md:w-80"
+            />
+          </motion.div>
+        </div>
+      </motion.div>
+    </BackgroundBeamsCollide>
+  </section>
+);
 
 export default About;

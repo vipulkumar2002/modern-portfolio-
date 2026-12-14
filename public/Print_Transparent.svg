@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="1024" viewBox="0 0 1280 1024" xml:space="preserve">
+<desc>Created with Fabric.js 5.3.0</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 640 512)" id="background-logo"  >
+<rect style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-opacity: 0; fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  x="-640" y="-512" rx="0" ry="0" width="1280" height="1024" />
+</g>
+<g transform="matrix(4.192147098173081 0 0 4.192147098173081 603.5292075775867 511.46348012889376)" id="logo-logo"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(0.06770721560460827 0 0 -0.06770721560460827 -43.844484536920106 -17.58390242859477)"  >
+<linearGradient id="SVGID_305620" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 1 0 519.4099999999999)"  x1="0" y1="0" x2="0" y2="1878">
+<stop offset="0%" style="stop-color:rgb(250,217,97);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(247,107,28);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_305620); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  transform=" translate(-722.11, -1458.475)" d="M 1292.63 1349.79 L 976 1349.79 C 967.18 1350.02 951.379 1352.27 944.031 1363.81 C 941.781 1367.74 934.5039999999999 1379.6699999999998 944.199 1399.3 L 1444.22 2397.54 L 661.176 2397.54 L 0 1645.66 L 937.355 519.41 L 1292.63 1349.79" stroke-linecap="round" />
+</g>
+		<g transform="matrix(0.06770721560460827 0 0 -0.06770721560460827 33.17057741128485 0)"  >
+<linearGradient id="SVGID_305621" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 1 979.8239999999998 0)"  x1="0" y1="0" x2="0" y2="2398">
+<stop offset="0%" style="stop-color:rgb(91,36,122);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(27,206,223);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_305621); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  transform=" translate(-1859.5819999999999, -1198.77)" d="M 2077.29 2397.54 L 1810.74 2397.54 L 1455.37 1720.3899999999999 L 1836.57 1720.3899999999999 C 1858.98 1720.3899999999999 1864.55 1709.8899999999999 1864.55 1709.8899999999999 C 1869.85 1697.9599999999998 1862.1299999999999 1685.1699999999998 1855.56 1676.2499999999998 L 979.824 468.359 L 1369.65 0 L 2739.34 1645.42 L 2077.29 2397.54" stroke-linecap="round" />
+</g>
+</g>
+</g>
+</svg>

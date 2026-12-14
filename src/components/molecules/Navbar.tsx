@@ -85,9 +85,9 @@ export const NavbarContainer = ({ children, className }: NavbarProps) => {
       {React.Children.map(children, (child) =>
         React.isValidElement(child)
           ? React.cloneElement(
-              child as React.ReactElement<{ visible?: boolean }>,
-              { visible },
-            )
+            child as React.ReactElement<{ visible?: boolean }>,
+            { visible },
+          )
           : child,
       )}
     </motion.div>
@@ -122,9 +122,9 @@ export const NavBody = ({ children, className, visible }: NavBodyProps) => {
       {React.Children.map(children, (child) =>
         React.isValidElement(child)
           ? React.cloneElement(
-              child as React.ReactElement<{ visible?: boolean }>,
-              { visible },
-            )
+            child as React.ReactElement<{ visible?: boolean }>,
+            { visible },
+          )
           : child,
       )}
     </motion.div>
@@ -260,10 +260,11 @@ export const NavbarLogo = () => {
       className="relative z-20 mr-4 flex items-center space-x-2 px-2 py-1 text-sm font-normal text-black"
     >
       <Image
-        src="/dj-logo.png"
-        alt="Deepesh Jain Logo || Frontend Developer || React Developer"
-        width={32}
-        height={32}
+        src="/FullLogo.png"
+        alt="Vipul Kumar Patel"
+        width={40}
+        height={40}
+        className="h-9 w-9 rounded-full border-2 border-white object-cover"
       />
     </Link>
   );
@@ -283,9 +284,9 @@ export const NavbarButton = ({
   className?: string;
   variant?: "primary" | "secondary" | "dark" | "gradient";
 } & (
-  | React.ComponentPropsWithoutRef<"a">
-  | React.ComponentPropsWithoutRef<"button">
-)) => {
+    | React.ComponentPropsWithoutRef<"a">
+    | React.ComponentPropsWithoutRef<"button">
+  )) => {
   const baseStyles =
     "px-4 py-2 flex justify-center rounded-full bg-white button bg-white text-backgroundBlue text-md lg:text-sm font-bold relative cursor-pointer hover:-translate-y-0.5 transition duration-200 text-center items-center gap-2";
 

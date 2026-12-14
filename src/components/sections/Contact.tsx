@@ -4,7 +4,8 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { FaArrowRight } from "react-icons/fa";
-import { SOCIAL_LINKS } from "@/utils/constants";
+import { CONTACT_EMAIL, CONTACT_PHONE, SOCIAL_LINKS } from "@/utils/constants";
+import { FiMail, FiPhone } from "react-icons/fi";
 import Modal from "../molecules/Modal";
 import { ContactForm } from "../molecules";
 
@@ -19,10 +20,11 @@ const Contact = () => {
       <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-y-2 text-center font-sans px-4 sm:px-6 lg:px-10 xl:px-16 mb-16">
         <div className="relative mb-4">
           <Image
-            src="/dj-logo.png"
-            alt="Deepesh Jain Logo || Fullstack Developer || React Developer"
+            src="/Print_Transparent.svg"
+            alt="Vipul Kumar Patel || Software Engineer"
             width={80}
             height={80}
+            className="h-20 w-20 md:h-24 md:w-24 lg:h-28 lg:w-28"
             draggable={false}
             loading="lazy"
           />
@@ -82,6 +84,16 @@ const Contact = () => {
               {icon}
             </a>
           ))}
+        </div>
+        <div className="mt-5 flex flex-col items-center justify-center gap-2 text-sm text-white/80 sm:flex-row sm:gap-6">
+          <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-2 hover:text-primaryYellow">
+            <FiMail aria-hidden="true" />
+            {CONTACT_EMAIL}
+          </a>
+          <a href={`tel:${CONTACT_PHONE}`} className="flex items-center gap-2 hover:text-primaryYellow">
+            <FiPhone aria-hidden="true" />
+            {CONTACT_PHONE}
+          </a>
         </div>
       </div>
 

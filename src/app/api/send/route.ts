@@ -2,14 +2,19 @@ import { MessageEmailTemplate } from "@/components/molecules";
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.NEXT_PUBLIC_RESEND_API_KEY);
-
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
-    const { email, message } = body;
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey) {
+      return NextResponse.json(
+        { error: "Email service is not configured" },
+        { status: 500 },
+      );
+    }
 
-    console.log(process.env.NEXT_PUBLIC_RESEND_API_KEY);
+    const body = await req.json();
+    const email = typeof body.email === "string" ? body.email.trim() : "";
+    const message = typeof body.message === "string" ? body.message.trim() : "";
 
     if (!email || !message) {
       return NextResponse.json(
@@ -18,9 +23,19 @@ export async function POST(req: Request) {
       );
     }
 
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return NextResponse.json(
+        { error: "Please provide a valid email address" },
+        { status: 400 },
+      );
+    }
+
+    const resend = new Resend(apiKey);
+
     const { data, error } = await resend.emails.send({
       from: "Portfolio <onboarding@resend.dev>",
-      to: ["jainsahabdj07@gmail.com"],
+      to: ["vipulkumarpatel2002@gmail.com"],
+      replyTo: email,
       subject: "Message from portfolio",
       react: MessageEmailTemplate({ email, message }),
     });

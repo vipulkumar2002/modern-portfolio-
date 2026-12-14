@@ -28,7 +28,6 @@ export { default as ReactQueryIcon } from "./ReactQueryIcon";
 export { default as RedisIcon } from "./RedisIcon";
 export { default as ReduxIcon } from "./ReduxIcon";
 export { default as ShadcnIcon } from "./ShadcnIcon";
-export { default as StrapiIcon } from "./StrapiIcon";
 export { default as TailwindIcon } from "./TailwindIcon";
 export { default as TypeScriptIcon } from "./TypeScriptIcon";
 export { default as VercelIcon } from "./VercelIcon";

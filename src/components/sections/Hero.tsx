@@ -26,7 +26,7 @@ const Hero: NextPage = () => {
         {/* Hero Content */}
         <div className="relative z-20 flex flex-col items-center text-center space-y-6 px-8 lg:px-10 xl:px-12 sm:max-w-[90%] md:max-w-[80%] lg:max-w-[70%] xl:max-w-[60%]">
           {/* <a
-            href="/Deepesh-Jain-Resume.pdf"
+            href="/Vipul-Patel-Resume.pdf"
             download
             className="relative flex items-center gap-1 px-1 border border-white/30 text-white/80 rounded-full bg-white/10 backdrop-blur-md transition-all duration-300 hover:bg-white/20 hover:text-white text-md font-sans"
           >
@@ -50,18 +50,18 @@ const Hero: NextPage = () => {
           {/* 💡 Engaging Subheading */}
           <h2 className="text-2xl md:text-3xl font-medium text-white/90 mt-4 font-sans flex items-center flex-col lg:flex-row gap-2 lg:gap-0">
             <span className="order-2 lg:order-1">
-              Hello, I&apos;m Deepesh Jain
+              Hello, I&apos;m Vipul Kumar Patel
             </span>
             <div className="w-[2.5em] h-[2.5em] lg:w-[1.5em] lg:h-[1.5em] overflow-hidden rounded-full border-2 border-blue-500 mx-3 hover:scale-125 order-1 lg:order-2 mb-3 lg:mb-0">
               <Image
-                src="/deepesh-profile.png"
-                alt="Deepesh Jain || Profile Image || Software Engineer"
+                src="/profile-pic-2.png"
+                alt="Vipul Kumar Patel || Profile Image || Software Engineer"
                 width={80}
                 height={80}
                 className="object-cover w-full h-full"
               />
             </div>
-            <span className="order-3">a Fullstack Developer</span>
+            <span className="order-3">a Software Engineer</span>
           </h2>
 
           {/* 🚀 Call-to-Action Button */}
@@ -89,7 +89,7 @@ const Hero: NextPage = () => {
             >
               {/* Button Text */}
               <a
-                href="/Deepesh-Jain-Resume.pdf"
+                href="/Vipul-Patel-Resume.pdf"
                 download
                 className="relative z-10"
               >

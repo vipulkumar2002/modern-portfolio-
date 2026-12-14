@@ -2,6 +2,18 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { FaCode, FaDatabase, FaFlask, FaNetworkWired, FaRobot, FaShieldHalved } from "react-icons/fa6";
+import {
+  SiAngular,
+  SiClaude,
+  SiCypress,
+  SiGithubcopilot,
+  SiLangchain,
+  SiNgrx,
+  SiOpenai,
+  SiPython,
+  SiSass,
+} from "react-icons/si";
 import { AuroraText } from "../atoms";
 import {
   AntDesignIcon,
@@ -33,7 +45,6 @@ import {
   RedisIcon,
   ReduxIcon,
   ShadcnIcon,
-  StrapiIcon,
   TailwindIcon,
   TypeScriptIcon,
   VercelIcon,
@@ -64,17 +75,51 @@ const categories = [
     ],
   },
   {
+    title: "Angular & Testing",
+    color: "blue",
+    skills: [
+      { title: "Angular", icon: <SiAngular /> },
+      { title: "NgRx", icon: <SiNgrx /> },
+      { title: "RxJS", icon: <FaCode /> },
+      { title: "SCSS", icon: <SiSass /> },
+      { title: "Reactive Forms", icon: <FaFlask /> },
+      { title: "Angular Routing & Guards", icon: <FaShieldHalved /> },
+      { title: "Cypress", icon: <SiCypress /> },
+      { title: "Unit Testing", icon: <FaFlask /> },
+    ],
+  },
+  {
     title: "Backend",
     color: "purple",
     skills: [
       { title: "Node.js", icon: <NodeJSIcon /> },
       { title: "Express.js", icon: <ExpressJSIcon /> },
       { title: "Knex.js", icon: <KnexIcon /> },
-      { title: "Strapi", icon: <StrapiIcon /> },
       { title: "MongoDB", icon: <MongoDBIcon /> },
       { title: "MySQL", icon: <MySQLIcon /> },
       { title: "PostgreSQL", icon: <PostgresIcon /> },
       { title: "Redis", icon: <RedisIcon /> },
+      { title: "Python", icon: <SiPython /> },
+      { title: "WebSockets", icon: <FaNetworkWired /> },
+      { title: "OAuth2", icon: <FaShieldHalved /> },
+      { title: "Data Modelling", icon: <FaDatabase /> },
+    ],
+  },
+  {
+    title: "Generative AI",
+    color: "violet",
+    skills: [
+      { title: "Generative AI", icon: <FaRobot /> },
+      { title: "LLMs", icon: <SiOpenai /> },
+      { title: "OpenAI APIs", icon: <SiOpenai /> },
+      { title: "LangChain", icon: <SiLangchain /> },
+      { title: "LangFlow", icon: <FaNetworkWired /> },
+      { title: "Prompt Engineering", icon: <FaCode /> },
+      { title: "AI Agents", icon: <FaRobot /> },
+      { title: "Tool Calling", icon: <FaCode /> },
+      { title: "Multi-Agent Orchestration", icon: <FaNetworkWired /> },
+      { title: "RAG", icon: <FaDatabase /> },
+      { title: "Vector Embeddings", icon: <FaDatabase /> },
     ],
   },
   {
@@ -86,6 +131,7 @@ const categories = [
       { title: "Docker", icon: <DockerIcon /> },
       { title: "Kubernetes", icon: <KubernetesIcon /> },
       { title: "Firebase", icon: <FirebaseIcon /> },
+      { title: "CI/CD Pipelines", icon: <FaNetworkWired /> },
     ],
   },
   {
@@ -99,6 +145,9 @@ const categories = [
       { title: "ESLint", icon: <EsLintIcon /> },
       { title: "Postman", icon: <PostmanIcon /> },
       { title: "VS Code", icon: <VsCodeIcon /> },
+      { title: "GitHub Copilot", icon: <SiGithubcopilot /> },
+      { title: "Cursor", icon: <FaCode /> },
+      { title: "Claude", icon: <SiClaude /> },
     ],
   },
 ];

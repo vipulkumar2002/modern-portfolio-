@@ -121,12 +121,12 @@ export const StickyScroll = ({ content }: StickyScrollProps) => {
             </div>
 
             <Image
-              alt={item.title + " || Deepesh Jain Projects || Fullstack"}
+              alt={item.title + " || Vipul Kumar Patel Projects || Software Engineer"}
               loading="lazy"
               width={1203}
               height={753}
               decoding="async"
-              className={`w-full max-w-[85%] translate-y-5 -rotate-3 rounded-t-lg border-[1.5px] border-white shadow-[0_0_30px_${item.backgroundColors[2]}] transition-all duration-300 will-change-transform lg:block lg:rotate-0 lg:group-hover:scale-[1.08] lg:group-hover:-rotate-3 lg:group-hover:translate-y-10`}
+              className={`h-auto max-h-[68%] w-full max-w-[85%] object-contain object-bottom rounded-t-lg border-[1.5px] border-white shadow-[0_0_30px_${item.backgroundColors[2]}] transition-all duration-300 will-change-transform lg:block lg:group-hover:scale-[1.03] lg:group-hover:-rotate-1`}
               src={item.projectImage}
             />
           </div>
@@ -194,7 +194,7 @@ export const StickyScroll = ({ content }: StickyScrollProps) => {
           <ImageCard key={index} item={item} />
         ))}
       </div>
-      <div className="sticky h-[60dvh] top-[20%] flex-3 text-neutral-600 hidden md:block">
+      <div className="sticky top-[10%] max-h-[calc(100dvh-2rem)] flex-3 overflow-y-auto pr-3 pb-8 text-neutral-600 hidden md:block">
         {content.map((item, index) => (
           <ProjectDetails key={index} item={item} index={index} />
         ))}

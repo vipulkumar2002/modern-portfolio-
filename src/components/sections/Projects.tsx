@@ -2,10 +2,16 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { FaCode, FaNetworkWired, FaRobot } from "react-icons/fa6";
 import { AuroraText } from "../atoms";
 import { StickyScroll } from "../molecules";
 import {
   SiAmazonwebservices,
+  SiAngular,
+  SiCypress,
+  SiJavascript,
+  SiLangchain,
+  SiNgrx,
   SiNodedotjs,
   SiOpenai,
   SiPostgresql,
@@ -18,51 +24,24 @@ import { FiGithub } from "react-icons/fi";
 const Projects = () => {
   const content = [
     {
-      title: "AI-Powered Load Optimization Advisor",
+      title: "AI-Powered Load Optimization Advisor Agent",
       shortSummary:
-        "An agentic AI solution for automating pre-shift dispatch planning, vehicle allocation, and logistics load optimization.",
+        "An agentic AI solution for intelligent logistics planning, dispatch automation, vehicle allocation, and load optimization.",
       description: [
-        "Designed an LLM-powered tool-calling agent with LangFlow and OpenAI APIs to automate complex planning workflows.",
-        "Integrated a custom Python optimization solver for LIFO sequencing, cubic utilization, and axle-weight constraints.",
-        "Combined natural-language interaction with deterministic optimization to support operational decision-making.",
-        "Reduced fleet requirements by 10-15% and shortened manual planning time from hours to seconds.",
+        "Designed and developed an LLM-powered tool-calling agent to automate pre-shift dispatch planning, vehicle allocation, and load optimization.",
+        "Integrated a custom Python optimization solver with the AI agent for LIFO sequencing, cubic utilization, and axle weight constraints.",
+        "Combined LLM-driven interaction with constraint-based optimization to support intelligent logistics planning and operational decision-making.",
+        "Achieved a 10–15% reduction in fleet requirements and reduced manual planning time from hours to seconds through AI-driven workflow automation.",
       ],
-      tagline: "Agentic AI for smarter logistics planning",
+      tagline: "Agentic AI for intelligent logistics planning",
       techs: [
-        { title: "LangFlow", icon: <SiOpenai /> },
+        { title: "LangFlow", icon: <SiLangchain /> },
         { title: "OpenAI", icon: <SiOpenai /> },
         { title: "Python", icon: <SiPython /> },
-        { title: "Tool Calling", icon: <SiOpenai /> },
+        { title: "Tool Calling", icon: <FaRobot /> },
+        { title: "Constraint Optimization", icon: <FaNetworkWired /> },
       ],
-      projectImage: "/portfolio.png",
-      backgroundColors: [
-        "rgb(35, 24, 100)",
-        "rgb(70, 55, 190)",
-        "rgb(135, 120, 245)",
-        "rgb(210, 205, 255)",
-        "rgb(245, 244, 255)",
-      ],
-      liveURL: "#",
-      githubURL: "#",
-    },
-    {
-      title: "Inventory Management System",
-      shortSummary:
-        "An enterprise retail solution for real-time inventory tracking, customizable counting workflows, and audit operations.",
-      description: [
-        "Built a React application with controlled forms and Redux Toolkit state management for inventory workflows.",
-        "Implemented dynamic count workflows and protected React Router routes for role-based access control.",
-        "Improved performance with React.lazy code splitting, memoization, and list virtualization for large datasets.",
-        "Debugged data synchronization and rendering issues across modules to improve application stability.",
-      ],
-      tagline: "Reliable inventory workflows for enterprise retail",
-      techs: [
-        { title: "React", icon: <SiReact /> },
-        { title: "TypeScript", icon: <SiTypescript /> },
-        { title: "Redux Toolkit", icon: <SiReact /> },
-        { title: "Protected Routing", icon: <SiReact /> },
-      ],
-      projectImage: "/localsearch.png",
+      projectImage: "/ai-load-optimization.png",
       backgroundColors: [
         "rgb(24, 70, 120)",
         "rgb(40, 120, 210)",
@@ -74,24 +53,27 @@ const Projects = () => {
       githubURL: "#",
     },
     {
-      title: "Educational Platform",
+      title: "Inventory Management System",
       shortSummary:
-        "A real-time EdTech platform for live assessments, interactive polling, course management, and learning progress.",
+        "An enterprise retail solution built around Angular for real-time inventory tracking, customizable counting workflows, and audit operations.",
       description: [
-        "Architected a responsive React frontend with modular components and WebSocket-powered live polling and assessments.",
-        "Built content management workflows with drag-and-drop interactions, rich-text editing, and media uploads.",
-        "Integrated secure Node.js REST APIs for authentication, course management, and progress tracking.",
-        "Added PostgreSQL-backed services and progressive web app capabilities for offline learning support.",
+        "Built a comprehensive Angular application with reactive forms and RxJS observables for real-time inventory tracking and audit workflows.",
+        "Implemented customizable count workflows using dynamic component rendering and Angular routing guards for role-based access control.",
+        "Wrote unit and Cypress end-to-end tests to validate critical workflows and catch regressions before deployment.",
+        "Optimized performance with lazy loading, OnPush change detection, and virtual scrolling for large inventory datasets.",
+        "Debugged and resolved data-sync and rendering issues across modules, improving application stability for end users.",
       ],
-      tagline: "Real-time learning experiences that scale",
+      tagline: "Reliable Angular workflows for enterprise retail",
       techs: [
+        { title: "Angular", icon: <SiAngular /> },
         { title: "React", icon: <SiReact /> },
+        { title: "JavaScript", icon: <SiJavascript /> },
         { title: "TypeScript", icon: <SiTypescript /> },
-        { title: "Node.js", icon: <SiNodedotjs /> },
-        { title: "PostgreSQL", icon: <SiPostgresql /> },
-        { title: "AWS", icon: <SiAmazonwebservices /> },
+        { title: "NgRx", icon: <SiNgrx /> },
+        { title: "RxJS", icon: <FaCode /> },
+        { title: "Cypress", icon: <SiCypress /> },
       ],
-      projectImage: "/ftc.png",
+      projectImage: "/omnicounts-inventory.png",
       backgroundColors: [
         "rgb(24, 80, 92)",
         "rgb(23, 120, 128)",
@@ -103,23 +85,28 @@ const Projects = () => {
       githubURL: "#",
     },
     {
-      title: "AI-Powered Assistant Prototype",
+      title: "Educational Platform",
       shortSummary:
-        "A multi-agent assistant for document analysis, intelligent extraction, and context-aware enterprise workflows.",
+        "A comprehensive EdTech platform for live assessments, interactive polling, course management, and learning progress.",
       description: [
-        "Built a LangChain multi-agent system for document analysis and intelligent information extraction.",
-        "Developed a React chat interface with streaming responses and conversation history management.",
-        "Designed custom tools, memory systems, and agent workflows for context-aware interactions across sessions.",
-        "Explored RAG, vector embeddings, and enterprise data retrieval to improve response relevance.",
+        "Architected a responsive Angular frontend with modular component structure and WebSocket-powered live polling and assessments.",
+        "Designed interactive content management workflows with drag-and-drop functionality, rich-text editing, and media uploads.",
+        "Developed scalable Node.js backend services and secure REST APIs for authentication, course management, and learning progress.",
+        "Wrote unit and Cypress tests for critical user flows, deployed the platform on AWS, and set up CI/CD workflows for automated delivery.",
       ],
-      tagline: "Enterprise knowledge, made conversational",
+      tagline: "Real-time learning experiences that scale",
       techs: [
-        { title: "LangChain", icon: <SiOpenai /> },
+        { title: "Angular", icon: <SiAngular /> },
         { title: "React", icon: <SiReact /> },
-        { title: "Python", icon: <SiPython /> },
-        { title: "OpenAI API", icon: <SiOpenai /> },
+        { title: "JavaScript", icon: <SiJavascript /> },
+        { title: "TypeScript", icon: <SiTypescript /> },
+        { title: "Node.js", icon: <SiNodedotjs /> },
+        { title: "PostgreSQL", icon: <SiPostgresql /> },
+        { title: "WebSockets", icon: <FaNetworkWired /> },
+        { title: "AWS", icon: <SiAmazonwebservices /> },
+        { title: "Cypress", icon: <SiCypress /> },
       ],
-      projectImage: "/portfolio.png",
+      projectImage: "/echo360-educational-platform.png",
       backgroundColors: [
         "rgb(35, 24, 100)",
         "rgb(70, 55, 190)",
