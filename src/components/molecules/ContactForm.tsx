@@ -157,24 +157,23 @@ const ContactForm = ({ handleClose }: ContactFormProps) => {
               {icon}
             </motion.a>
           ))}
-        </motion.div>
-
-        <div className="mb-6 flex flex-col items-center justify-center gap-2 text-sm text-neutral-300 sm:flex-row sm:gap-5">
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="flex items-center gap-2 transition-colors hover:text-primaryYellow"
+            aria-label="Email Vipul Patel"
+            title="Email"
+            className="text-2xl transition-colors duration-300 hover:text-primaryYellow"
           >
             <FiMail aria-hidden="true" />
-            <span>{CONTACT_EMAIL}</span>
           </a>
           <a
             href={`tel:${CONTACT_PHONE}`}
-            className="flex items-center gap-2 transition-colors hover:text-primaryYellow"
+            aria-label="Call Vipul Patel"
+            title="Phone"
+            className="text-2xl transition-colors duration-300 hover:text-primaryYellow"
           >
             <FiPhone aria-hidden="true" />
-            <span>{CONTACT_PHONE}</span>
           </a>
-        </div>
+        </motion.div>
 
         <div className="mx-auto h-px w-[50%] bg-gradient-to-r from-white/50 via-white/90 to-white/50 mb-6" />
 
