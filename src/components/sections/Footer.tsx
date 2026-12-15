@@ -1,11 +1,16 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import Link from "next/link";
 import { HiMail } from "react-icons/hi";
 import { CONTACT_EMAIL, CONTACT_PHONE, SOCIAL_LINKS } from "@/utils/constants";
 import { FiPhone } from "react-icons/fi";
 import { FaDownload } from "react-icons/fa6";
+import Modal from "../molecules/Modal";
 
 const Footer = () => {
+  const [isResumePreviewOpen, setIsResumePreviewOpen] = useState(false);
+
   return (
     <footer className="relative flex flex-col items-center justify-center w-full bg-backgroundBlue text-neutral-300 font-sans px-4 sm:px-6 lg:px-10 xl:px-16">
       <div className="mx-auto h-px w-full bg-gradient-to-r from-white/50 via-white/80 to-white/50" />
@@ -53,8 +58,11 @@ const Footer = () => {
               <li>
                 <a
                   href="/Vipul-Patel-Resume.pdf"
-                  download
-                  className="transition-colors hover:text-primaryYellow flex items-center gap-1"
+                  onClick={(event) => {
+                    event.preventDefault();
+                    setIsResumePreviewOpen(true);
+                  }}
+                  className="flex items-center justify-center gap-1 transition-colors hover:text-primaryYellow md:justify-start"
                 >
                   Resume <FaDownload />
                 </a>
@@ -126,6 +134,35 @@ const Footer = () => {
         Copyright © {new Date().getFullYear()} Vipul Kumar Patel. All rights
         reserved.
       </p>
+      <Modal
+        isOpen={isResumePreviewOpen}
+        onClose={() => setIsResumePreviewOpen(false)}
+      >
+        <div className="relative flex h-full w-full max-w-4xl flex-col gap-4">
+          <div className="flex justify-end gap-3">
+            <a
+              href="/Vipul-Patel-Resume.pdf"
+              download
+              className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-backgroundBlue transition hover:bg-primaryYellow"
+            >
+              <FaDownload />
+              Download
+            </a>
+            <button
+              type="button"
+              onClick={() => setIsResumePreviewOpen(false)}
+              className="rounded-full border border-white/50 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Close
+            </button>
+          </div>
+          <iframe
+            src="/Vipul-Patel-Resume.pdf"
+            title="Vipul Patel resume preview"
+            className="min-h-0 flex-1 rounded-lg bg-white"
+          />
+        </div>
+      </Modal>
     </footer>
   );
 };

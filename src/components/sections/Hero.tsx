@@ -10,6 +10,7 @@ import { ContactForm } from "../molecules";
 
 const Hero: NextPage = () => {
   const [isContactFormOpen, setIssContactFormOpen] = useState(false);
+  const [isResumePreviewOpen, setIsResumePreviewOpen] = useState(false);
 
   return (
     <AuroraBackground>
@@ -61,7 +62,7 @@ const Hero: NextPage = () => {
                 className="object-cover w-full h-full"
               />
             </div>
-            <span className="order-3">a Software Engineer</span>
+            <span className="order-3">a Senior Software Engineer</span>
           </h2>
 
           {/* 🚀 Call-to-Action Button */}
@@ -85,16 +86,11 @@ const Hero: NextPage = () => {
               className="relative flex items-center justify-center px-6 py-3 text-lg text-white bg-transparent border border-white/50
                         rounded-full shadow-lg hover:bg-gradient-to-r hover:from-purple-500 hover:to-blue-500 
                         transition-all duration-500 group overflow-hidden font-sans mt-4"
-              // onClick={() => toast.success("Blog is Coming Soon!")}
+              onClick={() => setIsResumePreviewOpen(true)}
+              type="button"
             >
               {/* Button Text */}
-              <a
-                href="/Vipul-Patel-Resume.pdf"
-                download
-                className="relative z-10"
-              >
-                Resume
-              </a>
+              <span className="relative z-10">Resume</span>
 
               <div className="ml-3 relative z-10">
                 <FiDownload className="text-xl text-white" />
@@ -110,6 +106,36 @@ const Hero: NextPage = () => {
         onClose={() => setIssContactFormOpen(false)}
       >
         <ContactForm handleClose={() => setIssContactFormOpen(false)} />
+      </Modal>
+
+      <Modal
+        isOpen={isResumePreviewOpen}
+        onClose={() => setIsResumePreviewOpen(false)}
+      >
+        <div className="relative flex h-full w-full max-w-4xl flex-col gap-4">
+          <div className="flex justify-end gap-3">
+            <a
+              href="/Vipul-Patel-Resume.pdf"
+              download
+              className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-backgroundBlue transition hover:bg-primaryYellow"
+            >
+              <FiDownload />
+              Download
+            </a>
+            <button
+              type="button"
+              onClick={() => setIsResumePreviewOpen(false)}
+              className="rounded-full border border-white/50 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10"
+            >
+              Close
+            </button>
+          </div>
+          <iframe
+            src="/Vipul-Patel-Resume.pdf"
+            title="Vipul Patel resume preview"
+            className="min-h-0 flex-1 rounded-lg bg-white"
+          />
+        </div>
       </Modal>
     </AuroraBackground>
   );
